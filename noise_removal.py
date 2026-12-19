@@ -1,5 +1,4 @@
 import re
-import re
 
 text = """i love #python and #nlp!
 visit [https://www.example.com](https://www.example.com)
